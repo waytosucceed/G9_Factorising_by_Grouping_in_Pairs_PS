@@ -1,0 +1,262 @@
+{
+  "heading": "G9_Factorising by Grouping in Pairs",
+  "topics": [
+    {
+      "heading": "Factorising by Grouping in Pairs",
+      "questions": [
+  
+
+  {
+    "questionNo": 1,
+    "question": [
+      "Factorising by grouping is simply the reverse of expanding two brackets.<br>Expand the following expression to see the four resulting terms:<br>y(y + 4) + 6(y + 4)<br> "
+    ],
+    "options": [
+      "y² + 4y + 6y + 10",
+      "y² + 4y + 6y + 24",
+      "2y + 10y + 24",
+      "y² + 24y + 24"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Expand the following expression carefully, paying attention to the negative sign in the middle.<br>3x(y - 2) - 4(y - 2)<br><br>______ ___dropdown___ ______ ___dropdown___ ______ ___dropdown___ ______"
+    ],
+    "input": ["", "", "", "", "", "", ""],
+    "dropdown": [
+      ["-", "+"],
+      ["-", "+"],
+      ["-", "+"]
+    ],
+    "answer": ["3xy", "-", "6x", "-", "4y", "+", "8"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "State the missing information to complete the factorisation.<br>Here, the common bracket itself acts as the Highest Common Factor.<br>m(m + 8) + 5(m + 8) = (m + 8)( ______ )<br> "
+    ],
+    "input": [""],
+    "answer": ["m + 5"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Identify the common binomial term, then completely factorise the expression.<br>7k(3k - 5) - w(3k - 5)<br> "
+    ],
+    "options": [
+      "(3k - 5)(7k + w)",
+      "(3k - 5)(7k - w)",
+      "(7k - 5)(3k - w)",
+      "(3k - w)(7k - w)"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Use the method of grouping in pairs to factorise the following expression completely:<br>y² + 5y + 3y + 15<br> "
+    ],
+    "options": [
+      "(y + 5)(y + 3)",
+      "(y + 3)(y + 15)",
+      "(y + 4)(y + 8)",
+      "(y + 8)(y + 15)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Factorise the four-term expression by grouping in pairs:<br>pq + pr + 7q + 7r<br> "
+    ],
+    "options": [
+      "(p + r)(q + 7)",
+      "(p + 7)(q + r)",
+      "(pq + 7)(r + 7)",
+      "(p + q)(r + 7)"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Factorise the expression completely. Be very careful with the signs when factoring the second pair!<br>m² + 7m - 4m - 28<br> "
+    ],
+    "options": [
+      "(m + 7)(m + 4)",
+      "(m - 7)(m - 4)",
+      "(m + 7)(m - 4)",
+      "(m - 7)(m + 4)"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Factorise the following algebraic expression by grouping in pairs:<br>3x² - 12xy - 5x + 20y<br><br>(______ ___dropdown___ ______)(______ ___dropdown___ ______)"
+    ],
+    "input": ["", "", "", "", "", ""],
+    "dropdown": [
+      ["-", "+"],
+      ["-", "+"]
+    ],
+    "answer": ["x", "-", "4y", "3x" , "-", "5"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Factorise the following expression completely. Pay close attention to the second pair of terms and remember to extract a factor of 1 where necessary.<br>p² + pq + p + q<br> "
+    ],
+    "options": [
+      "(p + q)(p)",
+      "(p + q)(p + 1)",
+      "p(p + q + 1)",
+      "(p + 1)(q + 1)"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Sometimes, grouping the first two and last two terms immediately doesn't work because they share no common factors.<br>Rearrange the terms first, and then factorise:<br>y² - 14 - 7y + 2y<br> "
+    ],
+    "options": [
+      "(y - 7)(y + 2)",
+      "(y - 2)(y + 7)",
+      "(y - 14)(y + 1)",
+      "(y - 7)(y - 2)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "To factorise the following complex expression, you must first expand the inner bracket to reveal the four separate terms.<br>Factorise completely:<br>x² - x(5p - q) - 5pq<br> "
+    ],
+    "options": [
+      "(x - 5p)(x - q)",
+      "(x + 5p)(x - q)",
+      "(x - 5p)(x + q)",
+      "(x + 5p)(x + q)"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Rearrange the terms so that each group has a common factor, then fully factorise the expression:<br>3xy + 20 + 4x + 15y<br> "
+    ],
+    "options": [
+      "(3y + 4)(x + 5)",
+      "(3x + 4)(y + 5)",
+      "(x + 4)(3y + 5)",
+      "(xy + 5)(3 + 4x)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The expression mn - 6n + 3m - 18 can be factorised in two different ways.<br>Method 1 groups the terms exactly as they are written.<br>Method 2 rearranges the middle two terms to form mn + 3m - 6n - 18.<br>Which of the following shows the correct intermediate step for Method 2 after taking out the highest common factors from each pair?<br> "
+    ],
+    "options": [
+      "m(n + 3) - 6(n + 3)",
+      "m(n + 3) - 6(n - 3)",
+      "n(m - 6) + 3(m - 6)",
+      "m(n - 6) + 3(n - 6)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A three-term quadratic expression can be converted into four terms to allow for grouping in pairs.<br>Notice that m² + 7m + 12 is mathematically identical to m² + 3m + 4m + 12, because 3m + 4m = 7m.<br>Use the method of grouping in pairs to completely factorise this new four-term expression:<br>m² + 3m + 4m + 12<br><br>(______ ___dropdown___ ______)(______ ___dropdown___ ______)"
+    ],
+    "input": ["", "", "", "", "", ""],
+    "dropdown": [
+      ["-", "+"],
+      ["-", "+"]
+    ],
+    "answer": ["m", "+", "3", "m" , "+", "4"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "You encounter an expression where the brackets are identical but reversed, like (a - b) and (b - a). You can fix this by factoring out a negative 1!<br>State the missing sign and term to make the brackets match:<br>a(k - 8) + b(8 - k) = a(k - 8) ______ b(k - 8)<br> "
+    ],
+    "input": [""],
+    "answer": ["-"]
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Use the opposite bracket trick to factorise the following expression completely:<br>5p(3y - 2) + 6q(2 - 3y)<br> "
+    ],
+    "options": [
+      "(3y - 2)(5p + 6q)",
+      "(3y - 2)(5p - 6q)",
+      "(2 - 3y)(5p + 6q)",
+      "(3y + 2)(5p - 6q)"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "The grouping method can also be used to factorise higher-power polynomials.<br>Factorise the cubic expression by grouping in pairs:<br>y³ + 5y² + 3y + 15<br> "
+    ],
+    "options": [
+      "(y² + 5)(y + 3)",
+      "(y² + 3)(y + 5)",
+      "(y + 3)(y² + 15)",
+      "(y + 5)(y² + 5)"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Factorise the following complex expression completely by grouping:<br>a²b - ac - ab² + bc<br><br>(______ ___dropdown___ ______)(______ ___dropdown___ ______)"
+    ],
+    "input": ["", "", "", "", "", ""],
+    "dropdown": [
+      ["-", "+"],
+      ["-", "+"]
+    ],
+    "answer": ["ab" , "-", "c", "a", "-", "b"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "The Array Method uses a 2x2 grid to factorise four terms visually.<br>If a 2x2 grid has the four inner areas: 8m², -12m, 6mn, and -9n, what are the two binomial factors on the outside edges of the grid?<br> "
+    ],
+    "options": [
+      "(4m + 3n)(2m - 3)",
+      "(2m + 3n)(4m - 3)",
+      "(4m - 3n)(2m + 3)",
+      "(8m + n)(m - 9)"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Factorising by grouping can be extended to expressions with more than four terms. Instead of grouping in pairs, you can group six terms into three pairs!<br>Factorise the following six-term expression completely by grouping it into three pairs:<br>4am - 4an + 7bm - 7bn + 2cm - 2cn<br><br>( ______ ___dropdown___ ______ )( ______ ___dropdown___ ______ ___dropdown___ ______ )"
+    ],
+    "input": ["", "", "", "", "", "", "", ""],
+    "dropdown": [
+      ["-", "+"],
+      ["-", "+"],
+      ["-", "+"]
+    ],
+    "answer": ["m", "-", "n", "4a", "+", "7b", "+", "2c"]
+  }
+
+]
+
+
+    }
+  ]
+}
